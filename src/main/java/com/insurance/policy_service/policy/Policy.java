@@ -1,4 +1,4 @@
-package de.emankode.insurance.policy;
+package com.insurance.policy_service.policy;
 
 import jakarta.persistence.*;
 
